@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-11-18T17:16:10.772589" rpa="false" schemaversion="5">
+<suite id="s1" name="Hello" source="C:\QAx\projects\mark85-robot-express\hello.robot">
+<test id="s1-t1" name="Devo mostrar mensagem de boas vindas" line="5">
+<kw name="Log" owner="BuiltIn">
+<msg time="2025-11-18T17:16:10.804059" level="INFO">Hello Robot Framework</msg>
+<arg>Hello Robot Framework</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2025-11-18T17:16:10.803791" elapsed="0.000339"/>
+</kw>
+<status status="PASS" start="2025-11-18T17:16:10.802777" elapsed="0.001661"/>
+</test>
+<doc>Um exemplo em Robot Framework</doc>
+<status status="PASS" start="2025-11-18T17:16:10.774262" elapsed="0.030874"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Hello" id="s1" pass="1" fail="0" skip="0">Hello</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
